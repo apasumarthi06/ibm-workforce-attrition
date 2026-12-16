@@ -1,0 +1,7 @@
+dash==4.5.0
+plotly==7.1.0
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
+threadpoolctl==3.6.0
+gunicorn==27.0.1
